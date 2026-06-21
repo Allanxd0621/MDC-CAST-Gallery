@@ -8,6 +8,21 @@ $username = '';
     $username = $_SESSION['name'];
 
 
+    //for posting post
+
+$noImgNote = '';
+
+if($_SERVER['REQUEST_METHOD'] == 'POST'){
+
+    if(empty($_FILES['postImg']) || empty($_POST['postCaption'])){
+
+        $noImgNote = "Please upload a proper img and caption";
+    }else{
+        $_SESSION['postImg'] = $_FILES['postImg'];
+    }
+
+}
+
 
 ?>
 
@@ -87,26 +102,31 @@ $username = '';
             </div>
         </div>
 
+
+<!--This is where you post -->
+
+<form method="POST" enctype="multipart/form-data">
         <div class="postPanel">
 
-    <!-- STEP 1: Choose Image -->
+    
     <div class="step step1">
         <h2>Select Photo</h2>
-        <input type="file" id="imageInput" accept="image/*">
+        <input type="file" id="imageInput" accept="image/*" name="postImg">
     </div>
 
-    <!-- STEP 2: Caption -->
+  
     <div class="step step2">
         <h2>Write Caption</h2>
 
         <img id="preview" />
-
-        <textarea id="captionInput" placeholder="Say something..."></textarea>
-
-        <button id="submitPost">Post</button>
+        
+        <textarea id="captionInput" placeholder="Say something..." name="postCaption"></textarea>
+        <p><?php echo $noImgNote ?></p>
+        <button id="submitPost" type="submit">Post</button>
     </div>
 
 </div>
+</form>
 
 
     
