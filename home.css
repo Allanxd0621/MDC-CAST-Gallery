@@ -1,0 +1,88 @@
+    body{
+            margin: 0;
+        }
+
+        .body{
+            margin: 0;
+            height: 100dvh;
+            width: 100%;
+            background-color: #0f172a;
+            z-index: -5;
+        }
+
+        header{
+            background: linear-gradient(to left, rgb(43, 36, 140),rgb(123, 123, 227));
+            margin: 0;
+            min-height: fit-content;
+            padding: 9px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            position: sticky;
+        }
+
+
+        .logo{
+            font-size: x-large;
+            font-family: 'Times New Roman', Times, serif;
+            color: white;
+        }
+
+        #profileIcon{
+            height: 4rem;
+            width: 4rem;
+            border-radius:50%;
+            background-color: aliceblue;
+
+        }
+
+
+        footer{
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 9px;
+        box-sizing: border-box;
+        background: linear-gradient(to left, rgb(43, 36, 140),rgb(123, 123, 227));
+        border-radius: 15px;
+        margin: 5px;
+        display: flex;
+        justify-content: space-between;
+        z-index: 100;
+}
+
+        input{
+            width: 6rem;
+            padding: 5px;
+            border-radius: 20px;
+            
+            transition:  width 0.5s ease ;
+        }
+
+        input:focus{
+            width: 12rem;
+           
+        }
+
+        #postBtn{
+            border: none;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius:  40%;
+            height: 2rem;
+            width: 2rem;
+            color: white;
+            font-size: xx-large;
+        }
+
+        #ntfBtn{
+            border: none;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius:  40%;
+            height: 2rem;
+            width: 2rem;
+            color: white;
+            font-size: xx-large; 
+        }
+        
+

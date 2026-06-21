@@ -1,0 +1,26 @@
+.changeProfilePanel{
+    visibility: hidden;
+    z-index: 1000;
+    background: rgba(0,0,0,0.4);
+    padding: 20px;
+    height: 100dvh;
+    transition:  transform 0.5s ease;
+    transform: translateY(100%);
+    display: flex;
+    flex-direction: column;
+    
+
+}
+
+.changeForm{
+    margin-top: 5rem;
+    display: flex;
+}
+
+
+
+.changeProfilePanelVisible{
+    visibility: visible;
+    transform: translateY(0);
+
+}

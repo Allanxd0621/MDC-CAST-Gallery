@@ -1,0 +1,50 @@
+/* MAIN PANEL */
+.postPanel{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    height: 100dvh;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(10, 10, 20, 0.95);
+
+    transform: translateY(100%);
+    visibility: hidden;
+
+    transition: transform 0.5s ease, visibility 0.5s ease;
+
+    color: white;
+}
+
+/* OPEN STATE */
+.postingPanelVisible{
+    transform: translateY(0);
+    visibility: visible;
+}
+
+/* STEPS */
+.step{
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+/* STEP 1 HIDE */
+.hidden{
+    display: none;
+}
+
+/* STEP 2 (ANIMATED) */
+.step2{
+    transform: translateX(100%);
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.step2.active{
+    transform: translateX(0);
+    opacity: 1;
+}
