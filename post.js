@@ -8,7 +8,11 @@ const step1 = document.querySelector('.step1');
 const step2 = document.querySelector('.step2');
 
 // OPEN PANEL
+
 postBtn.addEventListener('click', function () {
+
+    
+
     postPanel.classList.add('postingPanelVisible');
 
     // reset steps when opening
