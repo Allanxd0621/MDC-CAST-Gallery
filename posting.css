@@ -42,9 +42,33 @@
     transform: translateX(100%);
     opacity: 0;
     transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
 }
 
 .step2.active{
     transform: translateX(0);
     opacity: 1;
+}
+
+#captionInput{
+    border: none;
+    border-bottom: white solid 3px;
+    background: none;
+    margin-top: 2rem;
+    color: white;
+}
+
+#submitPost{
+    background: linear-gradient(to left, rgb(43, 36, 140),rgb(123, 123, 227));
+    padding: 10px;
+    border-radius: 12px;
+    color: white;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+#preview{
+    height: 20rem;
+    width: 30rem;
 }
